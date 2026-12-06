@@ -35,6 +35,9 @@ import com.childmathematics.apps.android.workschedule.feature.interests.api.R as
  * UI test for checking the correct behaviour of the Interests screen;
  * Verifies that, when a specific UiState is set, the corresponding
  * composables and details are shown
+ * UI-тест для проверки корректного поведения экрана «Интересы»;
+ * подтверждает, что при установке определённого состояния (UiState)
+ * отображаются соответствующие composable-компоненты и детали.
  */
 class InterestsScreenTest {
 
