@@ -10,9 +10,9 @@ compile-sdk = "37"  #
 # @keep
 ndkVersion = "30.0.16138531"    #		30.0.16138531rc1
 # @keep
-versionCode = "201"
+versionCode = "300"
 # @keep
-versionName = "2.0.1"
+versionName = "3.0.0"
 # @keep
 applicationId = "com.childmathematics.apps.android.workschedule"
 # @keep
@@ -94,7 +94,7 @@ room = "2.8.5"
 spotless = "8.12.0"
 truth = "1.4.5"
 turbine = "1.2.1"
-uiTestJunit4 = "1.12.1"     #
+uiTestJunit4 = "1.13.1"     #
 #================
 #===== Yandex =====
 #================
